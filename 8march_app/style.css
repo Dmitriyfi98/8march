@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #ffe6f0, #ffccff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+#slide-container {
+    text-align: center;
+}
+#slide-img {
+    max-width: 80%;
+    border-radius: 20px;
+}
+#slide-text {
+    font-size: 24px;
+    margin: 20px;
+    color: #ff0066;
+}
+#next-btn {
+    font-size: 18px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff66aa;
+    color: white;
+    cursor: pointer;
+}
+#next-btn:hover {
+    background-color: #ff3388;
+}
